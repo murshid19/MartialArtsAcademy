@@ -1,11 +1,11 @@
-# 🥋 Elite Martial Arts Website – README
+#  Elite Martial Arts Website – README
 
-## 📌 Project Overview
+## Project Overview
 The Elite Martial Arts website is a simple and user-friendly website created to promote a martial arts training center. It provides essential information about classes, the academy, and contact details.
 
 ---
 
-## 🎯 Objectives
+##  Objectives
 - Create a simple and responsive website  
 - Provide clear information about martial arts classes  
 - Ensure easy navigation for users  
@@ -13,7 +13,7 @@ The Elite Martial Arts website is a simple and user-friendly website created to 
 
 ---
 
-## 🛠️ Tools and Technologies Used
+##  Tools and Technologies Used
 - HTML5 – Structure of the website  
 - CSS3 – Styling and layout  
 - VS Code / Notepad – Code editor  
@@ -21,7 +21,7 @@ The Elite Martial Arts website is a simple and user-friendly website created to 
 
 ---
 
-## 📂 Website Structure
+##  Website Structure
 The website includes the following sections:
 
 - **Home** – Introduction to the academy  
@@ -31,7 +31,7 @@ The website includes the following sections:
 
 ---
 
-## ✨ Features
+##  Features
 - Clean and simple design  
 - Navigation bar  
 - CSS styling  
@@ -40,14 +40,14 @@ The website includes the following sections:
 
 ---
 
-## 🚀 How to Run
+##  How to Run
 1. Save the file as `index.html`  
 2. Open it in a web browser  
 3. The website will run automatically  
 
 ---
 
-## ⚠️ Limitations
+##  Limitations
 - No database  
 - No login system  
 - No functional contact form  
@@ -55,7 +55,7 @@ The website includes the following sections:
 
 ---
 
-## 🔮 Future Improvements
+##  Future Improvements
 - Add contact form  
 - Add images and videos  
 - Improve responsiveness  
